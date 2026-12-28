@@ -24,7 +24,7 @@ export default function Home() {
         <title>Liplan Lekipising | Senior Software Engineer</title>
         <meta
           name="description"
-          content="Senior software engineer in Kenya. I design, build and run production platforms for businesses: payments, bookings, WhatsApp sales, and the operations behind them."
+          content="Senior software engineer. I design, build and run production platforms for businesses: payments, bookings, WhatsApp sales, and the operations behind them."
         />
         <link rel="canonical" href="https://lekipising.com" />
         <meta
@@ -55,9 +55,8 @@ export default function Home() {
               </h1>
               <p>
                 I’m Liplan Lekipising, a senior software engineer. I design,
-                build and run production platforms for businesses in Kenya:
-                payments, bookings, WhatsApp sales, and the operations behind
-                them.
+                build and run production platforms for businesses: payments,
+                bookings, WhatsApp sales, and the operations behind them.
               </p>
               <div className="hero-actions">
                 <a href="#work" className="button button-lime">
