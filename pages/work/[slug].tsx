@@ -19,7 +19,7 @@ export default function CaseStudy({
   return (
     <>
       <Head>
-        <title>{project.name} | Liplan Lekipising</title>
+        <title>{`${project.name} | Liplan Lekipising`}</title>
         <meta name="description" content={project.summary} />
         <link
           rel="canonical"
